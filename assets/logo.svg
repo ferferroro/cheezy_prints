@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <radialGradient id="coinGrad" cx="38%" cy="34%" r="60%">
+      <stop offset="0%"   stop-color="#F5D98A"/>
+      <stop offset="30%"  stop-color="#D4AA3F"/>
+      <stop offset="65%"  stop-color="#B8860B"/>
+      <stop offset="100%" stop-color="#7A5900"/>
+    </radialGradient>
+    <radialGradient id="shineGrad" cx="35%" cy="30%" r="55%">
+      <stop offset="0%"   stop-color="#FFF3C4" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F5D98A" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="innerShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#7A5900" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Outer black ring -->
+  <circle cx="100" cy="100" r="98" fill="#0F0D08"/>
+
+  <!-- Gold coin body -->
+  <circle cx="100" cy="100" r="90" fill="url(#coinGrad)"/>
+
+  <!-- Inner border ring -->
+  <circle cx="100" cy="100" r="82" fill="none" stroke="#7A5900" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="100" cy="100" r="78" fill="none" stroke="#F5D98A" stroke-width="0.8" opacity="0.4"/>
+
+  <!-- CC Monogram: outer C -->
+  <path d="M 108 44
+             A 58 58 0 1 0 108 156
+             L 108 143
+             A 45 45 0 1 1 108 57
+             Z"
+        fill="url(#coinGrad)"
+        stroke="#0F0D08" stroke-width="1.5"
+        filter="url(#innerShadow)"/>
+
+  <!-- CC Monogram: inner C (rotated / offset) -->
+  <path d="M 100 62
+             A 40 40 0 1 0 100 138
+             L 100 128
+             A 30 30 0 1 1 100 72
+             Z"
+        fill="url(#coinGrad)"
+        stroke="#0F0D08" stroke-width="1.2"
+        transform="rotate(180 100 100)"
+        filter="url(#innerShadow)"/>
+
+  <!-- Shine overlay -->
+  <circle cx="100" cy="100" r="90" fill="url(#shineGrad)"/>
+</svg>
